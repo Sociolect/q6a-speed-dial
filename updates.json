@@ -1,0 +1,12 @@
+{
+  "addons": {
+    "q6a-speed-dial@local": {
+      "updates": [
+        {
+          "version": "0.5.4",
+          "update_link": "https://sociolect.github.io/q6a-speed-dial/9fa527a1a8a247bbb209-0.5.4.xpi"
+        }
+      ]
+    }
+  }
+}
